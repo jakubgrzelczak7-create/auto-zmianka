@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autozmianka",
+  "version": "${version}",
+  "name": "AutoZmianka",
+  "environment": "client",
+  "entrypoints": { "client": ["autozmianka.AutoZmianka"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
